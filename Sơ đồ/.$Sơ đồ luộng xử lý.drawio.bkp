@@ -1,0 +1,226 @@
+<mxfile host="Electron" modified="2025-08-16T09:15:34.737Z" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/24.1.0 Chrome/120.0.6099.109 Electron/28.1.0 Safari/537.36" etag="eXf3-smXCI4OoUNyci2Y" version="24.1.0" type="device">
+  <diagram name="Trang-1" id="7bpMq7z74eIemPwKCib5">
+    <mxGraphModel dx="1909" dy="1129" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="uWd1ns-pwCYY0GnxY7hH-1" value="Bắt đầu&amp;nbsp;" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="340" y="100" width="120" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="uWd1ns-pwCYY0GnxY7hH-2" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" source="uWd1ns-pwCYY0GnxY7hH-1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="390" y="350" as="sourcePoint" />
+            <mxPoint x="400" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uWd1ns-pwCYY0GnxY7hH-3" value="Đọc giá trị nhiệt độ ,&amp;nbsp; độ ẩm từ cảm biến DHTT&amp;nbsp;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="340" y="220" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uWd1ns-pwCYY0GnxY7hH-4" value="Nhiệt&amp;nbsp; độ &amp;gt; 35&amp;nbsp;°C and Độ ẩm &amp;gt;70%" style="rhombus;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="322.5" y="320" width="155" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="uWd1ns-pwCYY0GnxY7hH-5" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="uWd1ns-pwCYY0GnxY7hH-3" target="uWd1ns-pwCYY0GnxY7hH-4" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="390" y="350" as="sourcePoint" />
+            <mxPoint x="440" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uWd1ns-pwCYY0GnxY7hH-6" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.671;entryY=1.088;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" target="uWd1ns-pwCYY0GnxY7hH-25" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1240" y="470" as="sourcePoint" />
+            <mxPoint x="1240" y="570" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uWd1ns-pwCYY0GnxY7hH-7" value="Đúng" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="360" y="498" width="50" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="uWd1ns-pwCYY0GnxY7hH-8" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="477.5" y="390" as="sourcePoint" />
+            <mxPoint x="560" y="530" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="560" y="390" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uWd1ns-pwCYY0GnxY7hH-9" value="Sai&amp;nbsp;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="520" y="368" width="40" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="uWd1ns-pwCYY0GnxY7hH-10" value="Bật quạt thông qua chân điều khiển qua GPIO2&amp;nbsp;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="340" y="560" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uWd1ns-pwCYY0GnxY7hH-11" value="Tắt quạt thông qua chân điều khiển GPIO 2" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="500" y="528" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uWd1ns-pwCYY0GnxY7hH-12" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="400" y="620" as="sourcePoint" />
+            <mxPoint x="400" y="660" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uWd1ns-pwCYY0GnxY7hH-13" value="Kết thúc&amp;nbsp;" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="340" y="660" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="uWd1ns-pwCYY0GnxY7hH-14" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="560" y="588" as="sourcePoint" />
+            <mxPoint x="400" y="640" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="560" y="640" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uWd1ns-pwCYY0GnxY7hH-16" value="Bắt đầu&amp;nbsp;" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1176" y="100" width="120" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="uWd1ns-pwCYY0GnxY7hH-17" value="Kết thúc&amp;nbsp;" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1178" y="790" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="uWd1ns-pwCYY0GnxY7hH-18" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1237" y="170" as="sourcePoint" />
+            <mxPoint x="1237" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uWd1ns-pwCYY0GnxY7hH-19" value="Đọc giá trị khí gas từ cảm biến MQ2&amp;nbsp;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1180" y="220" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uWd1ns-pwCYY0GnxY7hH-20" value="Nồng độ khí gas&amp;gt; 2000&amp;nbsp;ppm" style="rhombus;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1163" y="330" width="155" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="uWd1ns-pwCYY0GnxY7hH-21" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1318" y="400" as="sourcePoint" />
+            <mxPoint x="1400.5" y="540" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1400.5" y="400" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uWd1ns-pwCYY0GnxY7hH-22" value="Bật còi cảnh báo qua GPIO 22 , Bật đèn cảnh báo qua GPIO23 , Mở cửa bằng servo qua GPIO4" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1176" y="640" width="124" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="uWd1ns-pwCYY0GnxY7hH-23" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="399.09" y="460" as="sourcePoint" />
+            <mxPoint x="399.09" y="560" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uWd1ns-pwCYY0GnxY7hH-24" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1239" y="280" as="sourcePoint" />
+            <mxPoint x="1239" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uWd1ns-pwCYY0GnxY7hH-25" value="Đúng&amp;nbsp;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="1200" y="490" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="uWd1ns-pwCYY0GnxY7hH-26" value="Sai&amp;nbsp;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="1350" y="373" width="40" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="uWd1ns-pwCYY0GnxY7hH-27" value="Tắt còi cảnh báo qua GPIO 22 , tắt đèn cảnh báo qua GPIO23 , Đóng cửa bằng servo sua 10s qua GPIO4" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1360" y="540" width="110" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="uWd1ns-pwCYY0GnxY7hH-28" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" source="uWd1ns-pwCYY0GnxY7hH-22" target="uWd1ns-pwCYY0GnxY7hH-17" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1238" y="650" as="sourcePoint" />
+            <mxPoint x="1290" y="580" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uWd1ns-pwCYY0GnxY7hH-29" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1400" y="640" as="sourcePoint" />
+            <mxPoint x="1240" y="760" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1400" y="760" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uWd1ns-pwCYY0GnxY7hH-30" value="Cập nhật trạng thái lên đèn cảnh báo và có thông báo cảnh báo&amp;nbsp;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1170" y="522" width="142" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="uWd1ns-pwCYY0GnxY7hH-31" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.542;entryY=0.005;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryPerimeter=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1240" y="589" as="sourcePoint" />
+            <mxPoint x="1240.04" y="641.3" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uW96_hpcQoMVQopg4OZP-1" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.671;entryY=1.088;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" target="uW96_hpcQoMVQopg4OZP-10" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="2065" y="480" as="sourcePoint" />
+            <mxPoint x="2065" y="580" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uW96_hpcQoMVQopg4OZP-2" value="Bắt đầu&amp;nbsp;" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="2001" y="110" width="120" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="uW96_hpcQoMVQopg4OZP-3" value="Kết thúc&amp;nbsp;" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="2001.5" y="840" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="uW96_hpcQoMVQopg4OZP-4" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="2062" y="180" as="sourcePoint" />
+            <mxPoint x="2062" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uW96_hpcQoMVQopg4OZP-5" value="Đọc phát hiện lửa từ Flame&amp;nbsp; sensor&amp;nbsp;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="2005" y="230" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uW96_hpcQoMVQopg4OZP-6" value="Phát hiện lửa&amp;nbsp;" style="rhombus;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1988" y="340" width="155" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="uW96_hpcQoMVQopg4OZP-7" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="2143" y="410" as="sourcePoint" />
+            <mxPoint x="2225.5" y="550" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="2225.5" y="410" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uW96_hpcQoMVQopg4OZP-8" value="Bật còi cảnh báo qua GPIO 22 , Bật đèn cảnh báo qua GPIO23 , Mở cửa bằng servo qua GPIO4 ,bật máy bơm mini qua relay qua GPIO15, ngắt nguồn điện qua GPIO21" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="2003" y="650" width="117" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="uW96_hpcQoMVQopg4OZP-9" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="2064" y="290" as="sourcePoint" />
+            <mxPoint x="2064" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uW96_hpcQoMVQopg4OZP-10" value="Đúng&amp;nbsp;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="2025" y="500" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="uW96_hpcQoMVQopg4OZP-11" value="Sai&amp;nbsp;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="2175" y="383" width="40" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="uW96_hpcQoMVQopg4OZP-12" value="Tắt còi cảnh báo qua GPIO 22 , tắt đèn cảnh báo qua GPIO23 , Đóng cửa bằng servo sua 10s qua GPIO4,Tắt máy bơm mini qua relay qua GPIO15 sau 10s ko phát hiện,Khôi phục nguồn điện&amp;nbsp;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="2185" y="550" width="135" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="uW96_hpcQoMVQopg4OZP-13" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" source="uW96_hpcQoMVQopg4OZP-8" target="uW96_hpcQoMVQopg4OZP-3" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="2063" y="660" as="sourcePoint" />
+            <mxPoint x="2115" y="590" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uW96_hpcQoMVQopg4OZP-14" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.399;exitY=1.017;exitDx=0;exitDy=0;exitPerimeter=0;" parent="1" source="uW96_hpcQoMVQopg4OZP-12" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="2225" y="650" as="sourcePoint" />
+            <mxPoint x="2060" y="800" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="2240" y="800" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uW96_hpcQoMVQopg4OZP-15" value="Cập nhật trạng thái lên đèn cảnh báo và có thông báo cảnh báo&amp;nbsp;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1995" y="532" width="142" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="uW96_hpcQoMVQopg4OZP-16" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.542;entryY=0.005;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryPerimeter=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="2065" y="599" as="sourcePoint" />
+            <mxPoint x="2065.04" y="651.3" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

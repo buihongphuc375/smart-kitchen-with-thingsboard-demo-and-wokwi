@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ThingsBoard Login</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      body,
+      html {
+        height: 100%;
+        margin: 0;
+        padding: 0;
+        background-image: url("https://cdn2.fptshop.com.vn/unsafe/Uploads/images/tin-tuc/181213/Originals/thingsboard-4.jpg");
+        background-size: cover; /* Ảnh phủ kín toàn màn hình */
+        background-position: center; /* Căn giữa ảnh */
+        background-repeat: no-repeat; /* Không lặp ảnh */
+        background-attachment: fixed; /* Ảnh cố định khi cuộn */
+      }
+    </style>
+  </head>
+  <body class="min-h-screen relative flex items-center justify-center p-4">
+    <!-- Overlay mờ -->
+    <div class="absolute inset-0 bg-black bg-opacity-40"></div>
+
+    <!-- Form Login -->
+    <div
+      class="relative w-full max-w-md bg-white bg-opacity-90 rounded-lg shadow-xl p-8"
+    >
+      <!-- Logo + Heading -->
+      <div class="text-center mb-8">
+        <img
+          src="https://play-lh.googleusercontent.com/RYS-4wZInS9Zai57zhxACDzgXCzX1gN1k6W6Ek_k43Q8vKwJNFd8hO05YxjwsMbVGx0=w240-h480-rw"
+          alt="Company Logo"
+          class="mx-auto h-12 w-auto mb-4"
+        />
+        <h2 class="text-3xl font-bold text-gray-800">ThingsBoard</h2>
+        <p class="text-gray-600 mt-2">Please sign in to continue</p>
+      </div>
+
+      <!-- Form -->
+      <form id="loginForm" class="space-y-6" novalidate>
+        <div>
+          <label for="email" class="block text-sm font-medium text-gray-700"
+            >Email</label
+          >
+          <input
+            type="email"
+            id="email"
+            name="email"
+            required
+            class="mt-1 block w-full px-4 py-3 rounded-md border border-gray-300 focus:border-indigo-500 focus:ring focus:ring-indigo-200 focus:ring-opacity-50"
+            placeholder="Enter your email"
+          />
+          <p class="mt-1 hidden text-sm text-red-600" id="email-error">
+            Please enter a valid email address
+          </p>
+        </div>
+
+        <div>
+          <label for="password" class="block text-sm font-medium text-gray-700"
+            >Password</label
+          >
+          <input
+            type="password"
+            id="password"
+            name="password"
+            required
+            minlength="8"
+            class="mt-1 block w-full px-4 py-3 rounded-md border border-gray-300 focus:border-indigo-500 focus:ring focus:ring-indigo-200 focus:ring-opacity-50"
+            placeholder="Enter password"
+          />
+          <p class="mt-1 hidden text-sm text-red-600" id="password-error">
+            Password must be at least 8 characters
+          </p>
+        </div>
+
+        <div class="flex items-center justify-between">
+          <div class="flex items-center">
+            <input
+              type="checkbox"
+              id="remember"
+              class="h-4 w-4 text-indigo-600 focus:ring-indigo-500 border-gray-300 rounded"
+            />
+            <label for="remember" class="ml-2 block text-sm text-gray-700"
+              >Remember me</label
+            >
+          </div>
+          <a
+            href="#"
+            class="text-sm font-medium text-indigo-600 hover:text-indigo-500"
+            >Forgot password?</a
+          >
+        </div>
+
+        <!-- Error message -->
+        <p id="login-error" class="text-sm text-red-600 hidden">
+          Invalid email or password
+        </p>
+
+        <!-- Button -->
+        <button
+          type="submit"
+          id="loginBtn"
+          class="w-full flex justify-center py-3 px-4 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-indigo-600 hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500 disabled:opacity-50"
+        >
+          Sign in
+        </button>
+      </form>
+
+      <div class="mt-6 text-center">
+        <p class="text-sm text-gray-600">
+          Don't have an account?
+          <a href="#" class="font-medium text-indigo-600 hover:text-indigo-500"
+            >Sign up</a
+          >
+        </p>
+      </div>
+    </div>
+
+    <script>
+      const SERVER_URL = "https://demo.thingsboard.io";
+      const DASHBOARD_ID = "2e980a90-74c9-11f0-b409-ef417801b9f4";
+
+      const form = document.getElementById("loginForm");
+      const emailInput = document.getElementById("email");
+      const passInput = document.getElementById("password");
+      const loginBtn = document.getElementById("loginBtn");
+      const loginError = document.getElementById("login-error");
+
+      form.addEventListener("submit", async (e) => {
+        e.preventDefault();
+
+        loginError.classList.add("hidden");
+        loginBtn.disabled = true;
+        loginBtn.textContent = "Signing in...";
+
+        try {
+          const res = await fetch(`${SERVER_URL}/api/auth/login`, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+              username: emailInput.value,
+              password: passInput.value,
+            }),
+          });
+
+          if (!res.ok) throw new Error("Login failed");
+
+          const data = await res.json();
+          const token = data.token;
+
+          // Lưu token nếu cần dùng sau này
+          localStorage.setItem("tb_token", token);
+
+          // Chuyển đến dashboard
+          window.location.href = `${SERVER_URL}/dashboard/${DASHBOARD_ID}?authToken=${token}`;
+        } catch (err) {
+          loginError.classList.remove("hidden");
+        } finally {
+          loginBtn.disabled = false;
+          loginBtn.textContent = "Sign in";
+        }
+      });
+    </script>
+  </body>
+</html>
